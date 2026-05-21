@@ -1,0 +1,14 @@
+{
+  "name": "agendador-viajes",
+  "version": "1.0.0",
+  "description": "Agenda vehicular con calendario, bitacora, gasolina, mantenimiento e incidencias usando MySQL agendacoche.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "mysql2": "^3.11.5"
+  }
+}
